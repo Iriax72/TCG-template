@@ -1,0 +1,4 @@
+Mettez dans ce dossiers les cartes.
+- Elle doivent être au format .webp
+- Elle doivent être nommée avec un entier positif: leur id
+Les noms des fichiers sont donc par exemple: 1.webp, 51.webp, 82.webp
