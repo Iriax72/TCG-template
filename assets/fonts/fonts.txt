@@ -1,4 +1,5 @@
-on a besoin de :
-
+On a besoin de : 
 - font1.ttf
 - font2.ttf
+
+L'application fonctionne aussi sans.
